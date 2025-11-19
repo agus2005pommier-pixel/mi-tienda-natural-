@@ -1,0 +1,30 @@
+/* Reset básico */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* Fuentes y colores naturales */
+body { font-family: 'Arial', sans-serif; line-height: 1.6; color: #333; background-color: #f5f5dc; } /* Beige natural */
+h1, h2 { color: #228b22; } /* Verde oscuro */
+
+/* Header */
+header { background-color: #8fbc8f; color: white; padding: 1rem; text-align: center; }
+nav a { margin: 0 1rem; color: white; text-decoration: none; font-weight: bold; }
+
+/* Productos */
+.productos-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; padding: 2rem; }
+.producto { background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); padding: 1rem; text-align: center; border: 1px solid #d2b48c; } /* Borde marrón claro */
+.producto img { max-width: 100%; height: 200px; object-fit: cover; border-radius: 4px; }
+.producto h3 { margin: 1rem 0; color: #228b22; }
+.producto p { margin-bottom: 1rem; }
+button { background-color: #daa520; color: white; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; font-weight: bold; }
+button:hover { background-color: #b8860b; }
+
+/* Contacto */
+#contacto { padding: 2rem; background-color: #f0e68c; } /* Amarillo claro natural */
+form { max-width: 600px; margin: 0 auto; }
+input, textarea { width: 100%; padding: 0.5rem; margin-bottom: 1rem; border: 1px solid #d2b48c; border-radius: 4px; }
+
+/* Footer */
+footer { background-color: #228b22; color: white; text-align: center; padding: 1rem; }
+
+/* Responsive */
+@media (max-width: 768px) { .productos-grid { grid-template-columns: 1fr; } }
